@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Caro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Game Caro</h1>
+
+<div class="panel">
+
+    <div>
+        <label for="playerMode">Chế độ chơi:</label>
+        <select id="playerMode">
+            <option value="pvp">2 người</option>
+            <option value="ai">Chơi với máy</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="playerSide">Bạn chơi:</label>
+        <select id="playerSide">
+            <option value="X">X (đi trước)</option>
+            <option value="O">O (đi sau)</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="boardSize">Kích thước:</label>
+        <select id="boardSize">
+            <option value="3">3x3</option>
+            <option value="5">5x5</option>
+            <option value="10">10x10</option>
+        </select>
+    </div>
+
+    <div id="ruleBox">
+        <label for="rule">Luật 10x10:</label>
+        <select id="rule">
+            <option value="normal">5 con thắng</option>
+            <option value="block">Chặn 2 đầu</option>
+        </select>
+    </div>
+
+    <button id="start">Bắt đầu</button>
+</div>
+
+<div id="status">Lượt của X</div>
+<div id="board"></div>
+<button id="reset">Reset</button>
+
+<script src="script.js"></script>
+</body>
+</html>
